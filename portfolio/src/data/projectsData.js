@@ -5,7 +5,7 @@ const projectsData = [
     "category": "Full-Stack E-commerce",
     "year": "2026",
     "role": "Full-Stack Developer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/CodeAlpha_CivilCard/main/image/Home.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/civil-card/main/image/Home.png",
     "preview": {
       "description": "The CodeAlpha CivilCard e-commerce project, configured to use a local backend. It includes account access, product search and detail pages, cart management and order placement."
     },
@@ -49,15 +49,15 @@ const projectsData = [
       "This is the CodeAlpha CivilCard source build with a locally configured backend. Its protected account flow, product search, cart and ordering features belong to this repository and are distinct from the separate-backend CivilCard version."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/CodeAlpha_CivilCard/main/image/Home.png",
-      "https://raw.githubusercontent.com/abdurrah0006/CodeAlpha_CivilCard/main/image/Authentication.png",
-      "https://raw.githubusercontent.com/abdurrah0006/CodeAlpha_CivilCard/main/image/Collections.png",
-      "https://raw.githubusercontent.com/abdurrah0006/CodeAlpha_CivilCard/main/image/Cart.png",
-      "https://raw.githubusercontent.com/abdurrah0006/CodeAlpha_CivilCard/main/image/Order.png"
+      "https://raw.githubusercontent.com/abdurrah0006/civil-card/main/image/Home.png",
+      "https://raw.githubusercontent.com/abdurrah0006/civil-card/main/image/Authentication.png",
+      "https://raw.githubusercontent.com/abdurrah0006/civil-card/main/image/Collections.png",
+      "https://raw.githubusercontent.com/abdurrah0006/civil-card/main/image/Cart.png",
+      "https://raw.githubusercontent.com/abdurrah0006/civil-card/main/image/Order.png"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/CodeAlpha_CivilCard"
+      "github": "https://https://github.com/abdurrah0006/civil-card"
     },
     "featured": true
   },
@@ -67,7 +67,7 @@ const projectsData = [
     "category": "Social Web Application",
     "year": "2026",
     "role": "Full-Stack Developer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/CodeAlpha_PetConnect/main/image/Home.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/pet-connect/main/image/Home.png",
     "preview": {
       "description": "A social platform for pet owners with user profiles, posts and follower relationships."
     },
@@ -111,17 +111,17 @@ const projectsData = [
       "PetConnect highlights the relationship between User authentication and the wider social web application experience. Its documented stack—JavaScript, React, Node.js, Express, MongoDB—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/CodeAlpha_PetConnect/main/image/Home.png",
-      "https://raw.githubusercontent.com/abdurrah0006/CodeAlpha_PetConnect/main/image/Feed.png",
-      "https://raw.githubusercontent.com/abdurrah0006/CodeAlpha_PetConnect/main/image/SignIn.png",
-      "https://raw.githubusercontent.com/abdurrah0006/CodeAlpha_PetConnect/main/image/SignUp.png",
-      "https://raw.githubusercontent.com/abdurrah0006/CodeAlpha_PetConnect/main/image/Profile.png",
-      "https://raw.githubusercontent.com/abdurrah0006/CodeAlpha_PetConnect/main/image/Post.png",
-      "https://raw.githubusercontent.com/abdurrah0006/CodeAlpha_PetConnect/main/image/Posting.png"
+      "https://raw.githubusercontent.com/abdurrah0006/pet-connect/main/image/Home.png",
+      "https://raw.githubusercontent.com/abdurrah0006/pet-connect/main/image/Feed.png",
+      "https://raw.githubusercontent.com/abdurrah0006/pet-connect/main/image/SignIn.png",
+      "https://raw.githubusercontent.com/abdurrah0006/pet-connect/main/image/SignUp.png",
+      "https://raw.githubusercontent.com/abdurrah0006/pet-connect/main/image/Profile.png",
+      "https://raw.githubusercontent.com/abdurrah0006/pet-connect/main/image/Post.png",
+      "https://raw.githubusercontent.com/abdurrah0006/pet-connect/main/image/Posting.png"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/CodeAlpha_PetConnect"
+      "github": "https://https://github.com/abdurrah0006/pet-connect"
     },
     "featured": true
   },
@@ -131,7 +131,7 @@ const projectsData = [
     "category": "Real-Time MERN Application",
     "year": "2026",
     "role": "Full-Stack Developer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/MERN_TaskManager/main/image/Dashboard.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/task-manager/main/image/Dashboard.png",
     "preview": {
       "description": "A full-stack task management application with task boards, status changes and live collaboration."
     },
@@ -178,15 +178,15 @@ const projectsData = [
       "Task Manager highlights the relationship between Task and project management and the wider real-time mern application experience. Its documented stack—React, Vite, Node.js, Express, MongoDB, JWT, Socket.IO—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/MERN_TaskManager/main/image/Login.png",
-      "https://raw.githubusercontent.com/abdurrah0006/MERN_TaskManager/main/image/Register.png",
-      "https://raw.githubusercontent.com/abdurrah0006/MERN_TaskManager/main/image/Tasks.png",
-      "https://raw.githubusercontent.com/abdurrah0006/MERN_TaskManager/main/image/Profile.png",
-      "https://raw.githubusercontent.com/abdurrah0006/MERN_TaskManager/main/image/Notifications.png"
+      "https://raw.githubusercontent.com/abdurrah0006/task-manager/main/image/Login.png",
+      "https://raw.githubusercontent.com/abdurrah0006/task-manager/main/image/Register.png",
+      "https://raw.githubusercontent.com/abdurrah0006/task-manager/main/image/Tasks.png",
+      "https://raw.githubusercontent.com/abdurrah0006/task-manager/main/image/Profile.png",
+      "https://raw.githubusercontent.com/abdurrah0006/task-manager/main/image/Notifications.png"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/MERN_TaskManager"
+      "github": "https://https://github.com/abdurrah0006/task-manager"
     },
     "featured": false
   },
@@ -196,7 +196,7 @@ const projectsData = [
     "category": "Real-Time MERN Application",
     "year": "2026",
     "role": "Full-Stack Developer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/Messenger_Chat/main/image/Chat_Light.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/messenger-chat/main/image/Chat_Light.png",
     "preview": {
       "description": "A real-time MERN chat application with authentication, group chats and notifications."
     },
@@ -240,17 +240,17 @@ const projectsData = [
       "Messenger Chat highlights the relationship between Authentication and the wider real-time mern application experience. Its documented stack—MongoDB, Express, React, Node.js, Socket.IO—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/Messenger_Chat/main/image/Chat_Dark.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Messenger_Chat/main/image/Chat_Login.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Messenger_Chat/main/image/Chat_Register.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Messenger_Chat/main/image/Group_chat.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Messenger_Chat/main/image/Message.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Messenger_Chat/main/image/Profile.png"
+      "https://raw.githubusercontent.com/abdurrah0006/messenger-chat/main/image/Chat_Dark.png",
+      "https://raw.githubusercontent.com/abdurrah0006/messenger-chat/main/image/Chat_Login.png",
+      "https://raw.githubusercontent.com/abdurrah0006/messenger-chat/main/image/Chat_Register.png",
+      "https://raw.githubusercontent.com/abdurrah0006/messenger-chat/main/image/Group_chat.png",
+      "https://raw.githubusercontent.com/abdurrah0006/messenger-chat/main/image/Message.png",
+      "https://raw.githubusercontent.com/abdurrah0006/messenger-chat/main/image/Profile.png"
 
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/Messenger_Chat"
+      "github": "https://https://github.com/abdurrah0006/messenger-chat"
     },
     "featured": false
   },
@@ -260,7 +260,7 @@ const projectsData = [
     "category": "MERN Application",
     "year": "2026",
     "role": "Full-Stack Developer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/MERN_Blogify/main/image/Blogify.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/blogify/main/image/Blogify.png",
     "preview": {
       "description": "A MERN blogging platform for creating, managing and discovering posts."
     },
@@ -307,16 +307,16 @@ const projectsData = [
       "Blogify highlights the relationship between User authentication and the wider mern application experience. Its documented stack—React, Vite, Node.js, Express, MongoDB, Mongoose, Cloudinary—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/MERN_Blogify/main/image/BlogifyFeed.png",
-      "https://raw.githubusercontent.com/abdurrah0006/MERN_Blogify/main/image/Login.png",
-      "https://raw.githubusercontent.com/abdurrah0006/MERN_Blogify/main/image/Register.png",
-      "https://raw.githubusercontent.com/abdurrah0006/MERN_Blogify/main/image/BlogifyPost.png",
-      "https://raw.githubusercontent.com/abdurrah0006/MERN_Blogify/main/image/BlogifyProfile.png",
-      "https://raw.githubusercontent.com/abdurrah0006/MERN_Blogify/main/image/CreatePost.png"
+      "https://raw.githubusercontent.com/abdurrah0006/blogify/main/image/BlogifyFeed.png",
+      "https://raw.githubusercontent.com/abdurrah0006/blogify/main/image/Login.png",
+      "https://raw.githubusercontent.com/abdurrah0006/blogify/main/image/Register.png",
+      "https://raw.githubusercontent.com/abdurrah0006/blogify/main/image/BlogifyPost.png",
+      "https://raw.githubusercontent.com/abdurrah0006/blogify/main/image/BlogifyProfile.png",
+      "https://raw.githubusercontent.com/abdurrah0006/blogify/main/image/CreatePost.png"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/MERN_Blogify"
+      "github": "https://https://github.com/abdurrah0006/blogify"
     },
     "featured": false
   },
@@ -326,7 +326,7 @@ const projectsData = [
     "category": "MERN Application",
     "year": "2026",
     "role": "Full-Stack Developer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/miniCRM/main/image/Login.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/mini-crm/main/image/Login.png",
     "preview": {
       "description": "A lead management system with secure admin access, follow-ups, search and dashboard analytics."
     },
@@ -371,15 +371,15 @@ const projectsData = [
       "miniCRM highlights the relationship between Admin authentication and the wider mern application experience. Its documented stack—MongoDB, Express, React, Node.js, JWT—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/miniCRM/main/image/Login.png",
-      "https://raw.githubusercontent.com/abdurrah0006/miniCRM/main/image/Dashboard.png",
-      "https://raw.githubusercontent.com/abdurrah0006/miniCRM/main/image/CreatingLead.png",
-      "https://raw.githubusercontent.com/abdurrah0006/miniCRM/main/image/AllLeads.png",
-      "https://raw.githubusercontent.com/abdurrah0006/miniCRM/main/image/LeadDetails.png"
+      "https://raw.githubusercontent.com/abdurrah0006/mini-crm/main/image/Login.png",
+      "https://raw.githubusercontent.com/abdurrah0006/mini-crm/main/image/Dashboard.png",
+      "https://raw.githubusercontent.com/abdurrah0006/mini-crm/main/image/CreatingLead.png",
+      "https://raw.githubusercontent.com/abdurrah0006/mini-crm/main/image/AllLeads.png",
+      "https://raw.githubusercontent.com/abdurrah0006/mini-crm/main/image/LeadDetails.png"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/miniCRM"
+      "github": "https://https://github.com/abdurrah0006/mini-crm"
     },
     "featured": false
   },
@@ -389,7 +389,7 @@ const projectsData = [
     "category": "MERN Application",
     "year": "2026",
     "role": "Full-Stack Developer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/Login_Registration/main/image/HomeBefore.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/mern-authentication/main/image/HomeBefore.png",
     "preview": {
       "description": "A MERN authentication project with registration, login, logout and protected routes."
     },
@@ -433,14 +433,14 @@ const projectsData = [
       "Login & Registration highlights the relationship between Registration and login and the wider mern application experience. Its documented stack—MongoDB, Express, React, Node.js, JWT—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/Login_Registration/main/image/HomeBefore.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Login_Registration/main/image/Register.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Login_Registration/main/image/Login.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Login_Registration/main/image/HomeAfter.png"
+      "https://raw.githubusercontent.com/abdurrah0006/mern-authentication/main/image/HomeBefore.png",
+      "https://raw.githubusercontent.com/abdurrah0006/mern-authentication/main/image/Register.png",
+      "https://raw.githubusercontent.com/abdurrah0006/mern-authentication/main/image/Login.png",
+      "https://raw.githubusercontent.com/abdurrah0006/mern-authentication/main/image/HomeAfter.png"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/Login_Registration"
+      "github": "https://https://github.com/abdurrah0006/mern-authentication"
     },
     "featured": false
   },
@@ -450,7 +450,7 @@ const projectsData = [
     "category": "React Website",
     "year": "2026",
     "role": "Frontend Developer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/MrBeanCafe/main/image/Hero.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/mr-bean-cafe/main/image/Hero.png",
     "preview": {
       "description": "A responsive cafe website with menu, gallery, reviews and contact pages."
     },
@@ -493,16 +493,16 @@ const projectsData = [
       "MrBean Cafe highlights the relationship between Menu and the wider react website experience. Its documented stack—React, Vite, Framer Motion, React Router—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/MrBeanCafe/main/image/Hero.png",
-      "https://raw.githubusercontent.com/abdurrah0006/MrBeanCafe/main/image/About.png",
-      "https://raw.githubusercontent.com/abdurrah0006/MrBeanCafe/main/image/Menu.png",
-      "https://raw.githubusercontent.com/abdurrah0006/MrBeanCafe/main/image/Gallery.png",
-      "https://raw.githubusercontent.com/abdurrah0006/MrBeanCafe/main/image/Contact.png",
-      "https://raw.githubusercontent.com/abdurrah0006/MrBeanCafe/main/image/Reviews.png"
+      "https://raw.githubusercontent.com/abdurrah0006/mr-bean-cafe/main/image/Hero.png",
+      "https://raw.githubusercontent.com/abdurrah0006/mr-bean-cafe/main/image/About.png",
+      "https://raw.githubusercontent.com/abdurrah0006/mr-bean-cafe/main/image/Menu.png",
+      "https://raw.githubusercontent.com/abdurrah0006/mr-bean-cafe/main/image/Gallery.png",
+      "https://raw.githubusercontent.com/abdurrah0006/mr-bean-cafe/main/image/Contact.png",
+      "https://raw.githubusercontent.com/abdurrah0006/mr-bean-cafe/main/image/Reviews.png"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/MrBeanCafe"
+      "github": "https://https://github.com/abdurrah0006/mr-bean-cafe"
     },
     "featured": true
   },
@@ -512,7 +512,7 @@ const projectsData = [
     "category": "3D Web Application",
     "year": "2026",
     "role": "Frontend Developer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/TeeLab/main/image/HomePage.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/tee-lab/main/image/HomePage.png",
     "preview": {
       "description": "A 3D T-shirt customizer for changing shirt colors, adding decals and exporting a design."
     },
@@ -554,12 +554,12 @@ const projectsData = [
       "TeeLab highlights the relationship between Interactive 3D preview and the wider 3d web application experience. Its documented stack—React, Vite, Three.js, React Three Fiber—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/TeeLab/main/image/HomePage.png",
-      "https://raw.githubusercontent.com/abdurrah0006/TeeLab/main/image/ProductEdit.png"
+      "https://raw.githubusercontent.com/abdurrah0006/tee-lab/main/image/HomePage.png",
+      "https://raw.githubusercontent.com/abdurrah0006/tee-lab/main/image/ProductEdit.png"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/TeeLab"
+      "github": "https://https://github.com/abdurrah0006/tee-lab"
     },
     "featured": false
   },
@@ -627,7 +627,7 @@ const projectsData = [
     "category": "Portfolio Website",
     "year": "2026",
     "role": "Web Developer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/PortfolioSide/main/Portfolio%20Abdur%20Rahman/image/19051.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/portfolio-classic/main/Portfolio%20Abdur%20Rahman/image/19051.png",
     "preview": {
       "description": "A personal portfolio website deployed with GitHub Pages."
     },
@@ -666,14 +666,14 @@ const projectsData = [
       "PortfolioSide highlights the relationship between Portfolio website and the wider portfolio website experience. Its documented stack—HTML, CSS, JavaScript—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/PortfolioSide/main/Portfolio%20Abdur%20Rahman/image/19051.png",
-      "https://raw.githubusercontent.com/abdurrah0006/PortfolioSide/main/Portfolio%20Abdur%20Rahman/image/profile-me.png",
-      "https://raw.githubusercontent.com/abdurrah0006/PortfolioSide/main/Portfolio%20Abdur%20Rahman/image/profile.jpg",
-      "https://raw.githubusercontent.com/abdurrah0006/PortfolioSide/main/Portfolio%20Abdur%20Rahman/parts/projects/19051.png"
+      "https://raw.githubusercontent.com/abdurrah0006/portfolio-classic/main/Portfolio%20Abdur%20Rahman/image/19051.png",
+      "https://raw.githubusercontent.com/abdurrah0006/portfolio-classic/main/Portfolio%20Abdur%20Rahman/image/profile-me.png",
+      "https://raw.githubusercontent.com/abdurrah0006/portfolio-classic/main/Portfolio%20Abdur%20Rahman/image/profile.jpg",
+      "https://raw.githubusercontent.com/abdurrah0006/portfolio-classic/main/Portfolio%20Abdur%20Rahman/parts/projects/19051.png"
     ],
     "links": {
-      "live": "https://abdurrah0006.github.io/PortfolioSide/",
-      "github": "https://github.com/abdurrah0006/PortfolioSide"
+      "live": "https://abdurrah0006.github.io/portfolio-classic/",
+      "github": "https://https://github.com/abdurrah0006/portfolio-classic"
     },
     "featured": false
   },
@@ -725,7 +725,7 @@ const projectsData = [
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/Portfolio_3D"
+      "github": "https://https://github.com/abdurrah0006/portfolio-3d"
     },
     "featured": false
   },
@@ -735,7 +735,7 @@ const projectsData = [
     "category": "Interactive Website",
     "year": "2026",
     "role": "Frontend Developer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/LandingPage_AsiaTour/main/image/LandingPage.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/asia-tour/main/image/LandingPage.png",
     "preview": {
       "description": "An animated Asia travel landing page with destination details and country information."
     },
@@ -776,12 +776,12 @@ const projectsData = [
       "Asia Tour Landing Page highlights the relationship between Destination detail overlay and the wider interactive website experience. Its documented stack—HTML, CSS, JavaScript—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/LandingPage_AsiaTour/main/image/LandingPage.png",
-      "https://raw.githubusercontent.com/abdurrah0006/LandingPage_AsiaTour/main/image/CountryDetail.png"
+      "https://raw.githubusercontent.com/abdurrah0006/asia-tour/main/image/LandingPage.png",
+      "https://raw.githubusercontent.com/abdurrah0006/asia-tour/main/image/CountryDetail.png"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/LandingPage_AsiaTour"
+      "github": "https://https://github.com/abdurrah0006/asia-tour"
     },
     "featured": false
   },
@@ -843,7 +843,7 @@ const projectsData = [
     "category": "Portfolio Website",
     "year": "2026",
     "role": "Frontend Developer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/PortfolioSimple/main/image/Home.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/portfolio-simple/main/image/Home.png",
     "preview": {
       "description": "A personal portfolio site with profile, experience, project and contact sections."
     },
@@ -884,14 +884,14 @@ const projectsData = [
       "PortfolioSimple highlights the relationship between Profile section and the wider portfolio website experience. Its documented stack—HTML, CSS, JavaScript—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/PortfolioSimple/main/image/Home.png",
-      "https://raw.githubusercontent.com/abdurrah0006/PortfolioSimple/main/image/Experience.png",
-      "https://raw.githubusercontent.com/abdurrah0006/PortfolioSimple/main/image/Projects.png",
-      "https://raw.githubusercontent.com/abdurrah0006/PortfolioSimple/main/image/Contact.png"
+      "https://raw.githubusercontent.com/abdurrah0006/portfolio-simple/main/image/Home.png",
+      "https://raw.githubusercontent.com/abdurrah0006/portfolio-simple/main/image/Experience.png",
+      "https://raw.githubusercontent.com/abdurrah0006/portfolio-simple/main/image/Projects.png",
+      "https://raw.githubusercontent.com/abdurrah0006/portfolio-simple/main/image/Contact.png"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/PortfolioSimple"
+      "github": "https://https://github.com/abdurrah0006/portfolio-simple"
     },
     "featured": false
   },
@@ -901,7 +901,7 @@ const projectsData = [
     "category": "Resume Website",
     "year": "2026",
     "role": "Frontend Developer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/ResumeSite/main/image/ResumeSiteLight.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/resume-site/main/image/ResumeSiteLight.png",
     "preview": {
       "description": "A responsive digital resume with theme switching and PDF export."
     },
@@ -942,12 +942,12 @@ const projectsData = [
       "Resume Site highlights the relationship between Responsive resume layout and the wider resume website experience. Its documented stack—HTML, CSS, JavaScript, html2pdf.js—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/ResumeSite/main/image/ResumeSiteLight.png",
-      "https://raw.githubusercontent.com/abdurrah0006/ResumeSite/main/image/ResumeSiteDark.png"
+      "https://raw.githubusercontent.com/abdurrah0006/resume-site/main/image/ResumeSiteLight.png",
+      "https://raw.githubusercontent.com/abdurrah0006/resume-site/main/image/ResumeSiteDark.png"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/ResumeSite"
+      "github": "https://https://github.com/abdurrah0006/resume-site"
     },
     "featured": false
   },
@@ -957,7 +957,7 @@ const projectsData = [
     "category": "UI/UX Website Design",
     "year": "2026",
     "role": "UI/UX Designer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_VisionaryLabs/main/Image/Visionary%20Labs%20Desktop.jpg",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/visionary-labs-ui/main/Image/Visionary%20Labs%20Desktop.jpg",
     "preview": {
       "description": "A responsive creative-agency landing page design with reusable components and interactive flows."
     },
@@ -997,12 +997,12 @@ const projectsData = [
       "VisionaryLabs highlights the relationship between Agency landing page and the wider ui/ux website design experience. Its documented stack—Figma—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_VisionaryLabs/main/Image/Visionary%20Labs%20Desktop.jpg",
-      "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_VisionaryLabs/main/Image/Visionary%20Labs%20Mobile.jpg"
+      "https://raw.githubusercontent.com/abdurrah0006/visionary-labs-ui/main/Image/Visionary%20Labs%20Desktop.jpg",
+      "https://raw.githubusercontent.com/abdurrah0006/visionary-labs-ui/main/Image/Visionary%20Labs%20Mobile.jpg"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/Syntecxhub_VisionaryLabs"
+      "github": "https://https://github.com/abdurrah0006/visionary-labs-ui"
     },
     "featured": false
   },
@@ -1012,7 +1012,7 @@ const projectsData = [
     "category": "UI/UX Dashboard Design",
     "year": "2026",
     "role": "UI/UX Designer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_ProjectPulse/main/ProjectPulse/Image/ProjectPulse.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/project-pulse-ui/main/ProjectPulse/Image/ProjectPulse.png",
     "preview": {
       "description": "A responsive project-management dashboard design for tracking work, teams and productivity."
     },
@@ -1052,12 +1052,12 @@ const projectsData = [
       "ProjectPulse highlights the relationship between Project tracking and the wider ui/ux dashboard design experience. Its documented stack—UI/UX Design—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_ProjectPulse/main/ProjectPulse/Image/ProjectPulse.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_ProjectPulse/main/ProjectPulse/Image/pulse.png"
+      "https://raw.githubusercontent.com/abdurrah0006/project-pulse-ui/main/ProjectPulse/Image/ProjectPulse.png",
+      "https://raw.githubusercontent.com/abdurrah0006/project-pulse-ui/main/ProjectPulse/Image/pulse.png"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/Syntecxhub_ProjectPulse"
+      "github": "https://https://github.com/abdurrah0006/project-pulse-ui"
     },
     "featured": false
   },
@@ -1067,7 +1067,7 @@ const projectsData = [
     "category": "Mobile App UI/UX Design",
     "year": "2026",
     "role": "UI/UX Designer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_FoodieGo/main/Image/HomePage.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/foodie-go-ui/main/Image/HomePage.png",
     "preview": {
       "description": "The FoodieGo mobile app design in Figma, covering onboarding, food discovery and customization, checkout, payment and order tracking."
     },
@@ -1107,16 +1107,16 @@ const projectsData = [
       "This repository is the FoodieGo app-screen design: onboarding, food discovery, checkout, payment and tracking. The separate case-study repository presents the project overview, final screens and outcome rather than duplicating this screen collection."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_FoodieGo/main/Image/HomePage.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_FoodieGo/main/Image/Cart.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_FoodieGo/main/Image/Order%20popup.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_FoodieGo/main/Image/Payment.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_FoodieGo/main/Image/Profile.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_FoodieGo/main/Image/Setting.png"
+      "https://raw.githubusercontent.com/abdurrah0006/foodie-go-ui/main/Image/HomePage.png",
+      "https://raw.githubusercontent.com/abdurrah0006/foodie-go-ui/main/Image/Cart.png",
+      "https://raw.githubusercontent.com/abdurrah0006/foodie-go-ui/main/Image/Order%20popup.png",
+      "https://raw.githubusercontent.com/abdurrah0006/foodie-go-ui/main/Image/Payment.png",
+      "https://raw.githubusercontent.com/abdurrah0006/foodie-go-ui/main/Image/Profile.png",
+      "https://raw.githubusercontent.com/abdurrah0006/foodie-go-ui/main/Image/Setting.png"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/Syntecxhub_FoodieGo"
+      "github": "https://https://github.com/abdurrah0006/foodie-go-ui"
     },
     "featured": false
   },
@@ -1126,7 +1126,7 @@ const projectsData = [
     "category": "UI/UX Case Study",
     "year": "2026",
     "role": "UI/UX Designer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_FoodieGo_CaseStudy/main/CaseStudy.png",
+    "image": "https://raw.githubusercontent.com/abdurrah0006/foodie-go-case-study/main/CaseStudy.png",
     "preview": {
       "description": "A case-study presentation for FoodieGo, separate from the repository containing the app screens. It documents the project overview, final screen designs and outcome."
     },
@@ -1164,14 +1164,14 @@ const projectsData = [
       "This repository documents and presents the FoodieGo design project. Use it to review the project overview, final-screen presentation and outcome; use the separate FoodieGo Mobile App Design repository to inspect the app screens themselves."
     ],
     "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_FoodieGo_CaseStudy/main/CaseStudy.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_FoodieGo_CaseStudy/main/Image/03%20Project%20Overview.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_FoodieGo_CaseStudy/main/Image/24%20Final%20Screens.png",
-      "https://raw.githubusercontent.com/abdurrah0006/Syntecxhub_FoodieGo_CaseStudy/main/Image/29%20Outcome.png"
+      "https://raw.githubusercontent.com/abdurrah0006/foodie-go-case-study/main/CaseStudy.png",
+      "https://raw.githubusercontent.com/abdurrah0006/foodie-go-case-study/main/Image/03%20Project%20Overview.png",
+      "https://raw.githubusercontent.com/abdurrah0006/foodie-go-case-study/main/Image/24%20Final%20Screens.png",
+      "https://raw.githubusercontent.com/abdurrah0006/foodie-go-case-study/main/Image/29%20Outcome.png"
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/Syntecxhub_FoodieGo_CaseStudy"
+      "github": "https://https://github.com/abdurrah0006/foodie-go-case-study"
     },
     "featured": false
   },
@@ -1844,7 +1844,7 @@ const projectsData = [
     ],
     "links": {
       "live": "Not deployed",
-      "github": "https://github.com/abdurrah0006/PythonProjectSchool"
+      "github": "https://https://github.com/abdurrah0006/python-school-projects"
     },
     "featured": false
   },
