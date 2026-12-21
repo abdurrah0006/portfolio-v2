@@ -622,62 +622,6 @@ const projectsData = [
     "featured": false
   },
   {
-    "id": "portfolio-side",
-    "title": "PortfolioSide",
-    "category": "Portfolio Website",
-    "year": "2026",
-    "role": "Web Developer",
-    "image": "https://raw.githubusercontent.com/abdurrah0006/portfolio-classic/main/Portfolio%20Abdur%20Rahman/image/19051.png",
-    "preview": {
-      "description": "A personal portfolio website deployed with GitHub Pages."
-    },
-    "overview": {
-      "title": "A published portfolio",
-      "description": "PortfolioSide is a Portfolio Website. A personal portfolio website deployed with GitHub Pages. Its main capabilities include Portfolio website, GitHub Pages deployment. The project uses HTML, CSS, JavaScript to support these functions. Images from the repository offer a view of the interface, and the GitHub link provides access to the available code or design files."
-    },
-    "problem": {
-      "title": "Project Focus",
-      "description": "The main design task for PortfolioSide is presenting Portfolio website, GitHub Pages deployment in a way that keeps this portfolio website easy to understand. Visitors should be able to recognize its purpose and find the relevant actions without extra explanation. The listed features define the project’s scope."
-    },
-    "solution": {
-      "title": "What the Project Provides",
-      "description": "PortfolioSide brings Portfolio website, GitHub Pages deployment into one portfolio website experience. The feature list describes its main user-facing capabilities, from Portfolio website through GitHub Pages deployment. This summary stays close to the functions shown in the project materials and avoids assuming behavior beyond the documented scope."
-    },
-    "development": {
-      "title": "Tools and Project Materials",
-      "description": "The repository lists HTML, CSS, JavaScript for PortfolioSide. This stack is the documented technical basis for its portfolio website scope and the features described above. The linked repository contains the source or design files, while the project images show examples of the interface."
-    },
-    "features": [
-      "Portfolio website",
-      "GitHub Pages deployment"
-    ],
-    "technologies": [
-      "HTML",
-      "CSS",
-      "JavaScript"
-    ],
-    "challenges": [
-      {
-        "description": "The interface needs to make Portfolio website easy to recognize while keeping GitHub Pages deployment accessible. A clear hierarchy helps users understand the available actions and how each part contributes to the portfolio website experience.",
-        "title": "Presenting portfolio website clearly"
-      }
-    ],
-    "learnings": [
-      "PortfolioSide highlights the relationship between Portfolio website and the wider portfolio website experience. Its documented stack—HTML, CSS, JavaScript—offers a concrete reference for how this project is organized, while the feature list and screenshots make its intended scope easier to review."
-    ],
-    "screenshots": [
-      "https://raw.githubusercontent.com/abdurrah0006/portfolio-classic/main/Portfolio%20Abdur%20Rahman/image/19051.png",
-      "https://raw.githubusercontent.com/abdurrah0006/portfolio-classic/main/Portfolio%20Abdur%20Rahman/image/profile-me.png",
-      "https://raw.githubusercontent.com/abdurrah0006/portfolio-classic/main/Portfolio%20Abdur%20Rahman/image/profile.jpg",
-      "https://raw.githubusercontent.com/abdurrah0006/portfolio-classic/main/Portfolio%20Abdur%20Rahman/parts/projects/19051.png"
-    ],
-    "links": {
-      "live": "https://abdurrah0006.github.io/portfolio-classic/",
-      "github": "https://https://github.com/abdurrah0006/portfolio-classic"
-    },
-    "featured": false
-  },
-  {
     "id": "portfolio-3d",
     "title": "3D Portfolio",
     "category": "3D Portfolio Website",
